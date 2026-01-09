@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Abitha | Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">Abitha</div>
+
+        <nav id="nav-menu" class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="menu-icon" onclick="toggleMenu()">
+            &#9776;
+        </div>
+    </header>
+
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+        <div class="hero-text">
+            <h1>Hello, I'm <span>Abitha J</span></h1>
+            <h3>Full Stack Developer</h3>
+            <p>
+                Passionate about building responsive web applications
+                using modern technologies.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="resume.pdf" download class="btn primary">Download Resume</a>
+                <a href="#contact" class="btn outline">Contact Me</a>
+            </div>
+        </div>
+
+        <div class="hero-img">
+            <img src="assets/abii.jpg" alt="Profile Photo">
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+        <h2>About Me</h2>
+        <p class="section-desc">
+            I am a passionate and motivated IT student with a strong foundation in web development. I have
+            hands-on experience building full-stack applications using **MERN (MongoDB, Express.js, React.js, Node.js)**
+            and **ASP.NET Web Forms with C#**, combining both backend and frontend skills to create efficient,
+            user-friendly
+            solutions.
+        </p>
+
+        <!-- Social Icons -->
+        <div class="social-icons">
+            <a href="https://github.com/abithajothimurugan" target="_blank" title="GitHub">
+                <i class="fab fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/abitha-jothimurugan-158240318/" target="_blank" title="LinkedIn">
+                <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="mailto:abithajothimurugan06@gmail.com" target="_blank" title="Email">
+                <i class="fas fa-envelope"></i>
+            </a>
+        </div>
+    </section>
+
+
+
+
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+        <h2>Skills</h2>
+
+        <div class="skills-container">
+            <span class="skill-pill">HTML</span>
+            <span class="skill-pill">CSS</span>
+            <span class="skill-pill">JavaScript</span>
+            <span class="skill-pill">React</span>
+            <span class="skill-pill">Node.js</span>
+            <span class="skill-pill">MongoDB</span>
+        </div>
+    </section>
+
+
+
+
+    <!-- EDUCATION -->
+    <section id="education" class="section">
+        <h2>Education</h2>
+
+        <div class="education-grid">
+
+            <!-- LEFT COLUMN -->
+            <div class="edu-column">
+
+                <div class="edu-item">
+                    <span class="edu-dot"></span>
+                    <div class="edu-content">
+                        <span class="edu-year">2023 – 2025</span>
+                        <h3>MCA</h3>
+                        <p>Fatima College, Madurai</p>
+                        <p class="edu-mark">CGPA: 8.1</p>
+                    </div>
+                </div>
+
+                <div class="edu-item">
+                    <span class="edu-dot"></span>
+                    <div class="edu-content">
+                        <span class="edu-year">2020 – 2023</span>
+                        <h3>BCA</h3>
+                        <p>Fatima College, Madurai</p>
+                        <p class="edu-mark">CGPA: 8.6</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- RIGHT COLUMN -->
+            <div class="edu-column">
+
+                <div class="edu-item">
+                    <span class="edu-dot"></span>
+                    <div class="edu-content">
+                        <span class="edu-year">2019 – 2020</span>
+                        <h3>HSC</h3>
+                        <p>St.Antony’s Girls Hr. Sec School, Madurai</p>
+                        <p class="edu-mark">Percentage: 67%</p>
+                    </div>
+                </div>
+
+                <div class="edu-item">
+                    <span class="edu-dot"></span>
+                    <div class="edu-content">
+                        <span class="edu-year">2017 – 2018</span>
+                        <h3>SSLC</h3>
+                        <p>St.Antony’s Girls Hr. Sec School, Madurai</p>
+                        <p class="edu-mark">Percentage: 85%</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Horizontal line -->
+        <hr style="margin: 50px 0; border: 1px solid var(--primary);">
+
+        <!-- Internship Section -->
+        <div class="internship-section">
+            <div class="edu-item">
+                <span class="edu-dot"></span>
+                <div class="edu-content">
+                    <h1>Internship</h1>
+                    <span class="edu-year">Web Developer Internship</span>
+                    <h3>ScopeTech Software Solution</h3>
+                    <p>Training Duration: 2 ½ Months</p>
+                    <p>
+                        I gained hands-on experience in full-stack web development. I worked extensively with HTML, CSS,
+                        JavaScript, and the
+                        MERN stack (MongoDB, Express.js, React.js, Node.js) to build practical web applications.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+
+
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+        <h2>Projects</h2>
+
+        <div class="project-grid">
+            <div class="project-card">
+                <h3>WatchTicktale Watch Website</h3>
+                <p>
+                    A responsive and interactive WatchTicktale built using <strong>HTML, CSS, and
+                        JavaScript</strong>.
+                    Users can view different watch products, see hover animations, and interact with buttons for a
+                    smooth
+                    browsing experience.
+                </p>
+                <p><strong>Tech Used:</strong> HTML, CSS, JavaScript</p>
+
+                <!-- Links -->
+                <div class="project-links">
+                    <a href="https://abithajothimurugan.github.io/WatchTicktale/" target="_blank"
+                        class="btn outline">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact-section">
+        <h2>Contact Me</h2>
+
+        <div class="contact-container">
+
+            <!-- LEFT: FORM -->
+            <form class="contact-form">
+                <input type="text" placeholder="Your Name" required />
+                <input type="tel" placeholder="Your Phone Number" required />
+                <input type="email" placeholder="Your Email" required />
+                <textarea placeholder="Your Message" rows="4"></textarea>
+
+                <button type="submit" class="btn primary">
+                    Send Message
+                </button>
+            </form>
+
+            <!-- RIGHT: DETAILS -->
+            <div class="contact-details">
+                <p><strong>Name:</strong> Abitha J</p>
+                <p>
+                    <strong>Phone:</strong>
+                    <a href="tel:+91 97862 86638">+91 97862 86638</a>
+                </p>
+                <p>
+                    <strong>Email:</strong>
+                    <a href="mailto:abithajothimurugan06@gmail.com">
+                        abithajothimurugan06@gmail.com
+                    </a>
+                </p>
+
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/abitha-jothimurugan-158240318/" target="_blank">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg"
+                            alt="LinkedIn">
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+
+
+    <footer>
+        <p>© copyright Abitha. design and developed by me.</p>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
